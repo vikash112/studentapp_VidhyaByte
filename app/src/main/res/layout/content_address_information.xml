@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="PERMANENT ADDRESS"
+        android:textColor="#9CA3AF"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="#F9FAFB"
+        android:padding="12dp"
+        android:text="H NO. 1/7065 GOVIND MARG, SHIVAJI PARK SHAHDRARA, DELHI, DELHI, INDIA, 110032"
+        android:textColor="#374151"
+        android:textSize="14sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingBottom="4dp"
+        android:text="CORRESPONDENT ADDRESS"
+        android:textColor="#9CA3AF"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F9FAFB"
+        android:padding="12dp"
+        android:text="H NO. 1/7065 GOVIND MARG, SHIVAJI PARK SHAHDRARA, DELHI, DELHI, INDIA, 110032"
+        android:textColor="#374151"
+        android:textSize="14sp" />
+</LinearLayout>

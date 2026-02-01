@@ -45,6 +45,8 @@ import ManageUserPage from './components/ManageUserPage'; // Import
 import { AndroidXMLModal } from './components/AndroidXMLModal';
 import { CURRENT_USER, MOCK_NOTICES, FILTERS } from './constants';
 import { TabOption, FilterOption } from './types';
+import MyCoursesPage from './components/MyCoursesPage';
+import VideoPlayerPage from './components/VideoPlayerPage';
 
 const App: React.FC = () => {
   const [activeTab, setActiveTab] = useState<TabOption>(TabOption.UPDATES);
@@ -53,7 +55,7 @@ const App: React.FC = () => {
   const [isProfileMenuOpen, setIsProfileMenuOpen] = useState(false);
   
   // Navigation State
-  const [currentPage, setCurrentPage] = useState<'HOME' | 'FEES' | 'PAY_FEES' | 'PAYMENT_DETAILS' | 'LEAVES' | 'ACHIEVEMENTS' | 'CERTIFICATE' | 'HOMEWORK' | 'HOMEWORK_DETAILS' | 'SYLLABUS' | 'SYLLABUS_DETAILS' | 'REMARKS' | 'TIME_TABLE' | 'RESULTS' | 'ATTENDANCE' | 'CALENDAR' | 'CIRCULARS' | 'IMAGE_GALLERY' | 'GALLERY_DETAILS' | 'MAIL_BOX' | 'COMPOSE_MAIL' | 'SMS_HISTORY' | 'ATTENDER' | 'FEEDBACK' | 'INFIRMARY' | 'LIBRARY' | 'SCHOOL_VISIT' | 'TRANSPORT' | 'NOTIFICATIONS' | 'NOTIFICATION_DETAILS' | 'QUIZ' | 'LEADERBOARD' | 'TRAINING_DETAILS' | 'QUIZ_PLAYER' | 'QUIZ_RESULT' | 'PROFILE' | 'MANAGE_USER'>('HOME');
+  const [currentPage, setCurrentPage] = useState<'HOME' | 'FEES' | 'PAY_FEES' | 'PAYMENT_DETAILS' | 'LEAVES' | 'ACHIEVEMENTS' | 'CERTIFICATE' | 'HOMEWORK' | 'HOMEWORK_DETAILS' | 'SYLLABUS' | 'SYLLABUS_DETAILS' | 'REMARKS' | 'TIME_TABLE' | 'RESULTS' | 'ATTENDANCE' | 'CALENDAR' | 'CIRCULARS' | 'IMAGE_GALLERY' | 'GALLERY_DETAILS' | 'MAIL_BOX' | 'COMPOSE_MAIL' | 'SMS_HISTORY' | 'ATTENDER' | 'FEEDBACK' | 'INFIRMARY' | 'LIBRARY' | 'SCHOOL_VISIT' | 'TRANSPORT' | 'NOTIFICATIONS' | 'NOTIFICATION_DETAILS' | 'QUIZ' | 'LEADERBOARD' | 'TRAINING_DETAILS' | 'QUIZ_PLAYER' | 'QUIZ_RESULT' | 'PROFILE' | 'MANAGE_USER' | 'MY_COURSES' | 'VIDEO_PLAYER'>('HOME');
   const [paymentAmount, setPaymentAmount] = useState(0);
   const [selectedAchievement, setSelectedAchievement] = useState<Achievement | null>(null);
   const [selectedHomework, setSelectedHomework] = useState<HomeworkItem | null>(null);
@@ -99,6 +101,8 @@ const App: React.FC = () => {
     else if (page === 'QUIZ') setCurrentPage('QUIZ');
     else if (page === 'PROFILE') setCurrentPage('PROFILE');
     else if (page === 'MANAGE_USER') setCurrentPage('MANAGE_USER');
+    else if (page === 'MY_COURSES') setCurrentPage('MY_COURSES');
+    else if (page === 'VIDEO_PLAYER') setCurrentPage('VIDEO_PLAYER');
     else setCurrentPage('HOME');
   };
 
@@ -327,6 +331,10 @@ const App: React.FC = () => {
             onBack={() => setCurrentPage('HOME')}
           />
         );
+    case 'MY_COURSES':
+        return <MyCoursesPage onBack={() => setCurrentPage('HOME')} />;
+    case 'VIDEO_PLAYER':
+        return <VideoPlayerPage onBack={() => setCurrentPage('HOME')} />;
       default:
         // Default: Dashboard Home
         return (

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.educonnect">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EduConnect">
+
+         <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="YOUR_API_KEY" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".FeesPageActivity" />
+        <activity android:name=".QuizPlayerPageActivity" />
+        <activity android:name=".MyCoursesActivity" />
+        <activity android:name=".VideoPlayerActivity" />
+        <activity android:name=".SmsHistoryActivity" />
+        <activity android:name=".TransportPageActivity" />
+        <activity android:name=".HomeworkPageActivity" />
+        <activity android:name=".ProfilePageActivity" />
+        <activity android:name=".LeaveApplyPageActivity" />
+        <activity android:name=".TeacherListPageActivity" />
+        <activity android:name=".ExamResultPageActivity" />
+        <activity android:name=".DateSheetActivity" />
+        <activity android:name=".AttendancePageActivity" />
+        <activity android:name=".CalendarActivity" />
+        <activity android:name=".CircularsActivity" />
+        <activity android:name=".ImageGalleryActivity" />
+        <activity android:name=".InfirmaryActivity" />
+        <activity android:name=".MailBoxActivity" />
+        <activity android:name=".AchievementsPageActivity" />
+        <activity android:name=".AllMenusActivity" />
+        <activity android:name=".CertificateActivity" />
+        <activity android:name=".ComposeMailActivity" />
+        <activity android:name=".FeedbackActivity" />
+        <activity android:name=".GalleryDetailsActivity" />
+        <activity android:name=".HomeworkDetailsActivity" />
+        <activity android:name=".LeaderboardActivity" />
+        <activity android:name=".LeavesActivity" />
+        <activity android:name=".ManageUserActivity" />
+    </application>
+
+</manifest>

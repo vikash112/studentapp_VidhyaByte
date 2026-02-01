@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cyan_50">#ecfeff</color>
+    <color name="cyan_500">#06b6d4</color>
+    <color name="rose_50">#fff1f2</color>
+    <color name="rose_800">#9f1239</color>
+    <color name="green_50">#f0fdf4</color>
+    <color name="green_600">#16a34a</color>
+    <color name="purple_50">#faf5ff</color>
+    <color name="purple_600">#9333ea</color>
+    <color name="orange_50">#fff7ed</color>
+    <color name="orange_500">#f97316</color>
+</resources>
