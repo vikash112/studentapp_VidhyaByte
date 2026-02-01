@@ -1,0 +1,5 @@
+{
+  "name": "EduConnect Student App",
+  "description": "A mobile-first student dashboard for Android, featuring circular updates, school calendar, and an AI-powered school assistant.",
+  "requestFramePermissions": []
+}
